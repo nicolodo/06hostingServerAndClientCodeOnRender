@@ -1,0 +1,5 @@
+.env
+
+# node install folder
+node_modules
+
